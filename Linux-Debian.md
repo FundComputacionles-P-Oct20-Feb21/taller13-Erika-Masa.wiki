@@ -1,0 +1,1 @@
+versiones de Linux Debian 
